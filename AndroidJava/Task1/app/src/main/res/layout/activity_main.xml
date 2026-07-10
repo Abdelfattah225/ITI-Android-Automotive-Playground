@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/screen_bg">
+
+<LinearLayout
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp"
+    tools:context=".MainActivity">
+
+    <!-- Header -->
+    <TextView
+        android:id="@+id/headerLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pay Finder"
+        android:textColor="@color/highlight"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/subHeaderLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Estimate your monthly salary"
+        android:textColor="@color/sub_text"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:layout_marginBottom="28dp" />
+
+    <!-- Experience input -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/experienceBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:hint="Experience (years)"
+        app:helperText="Required"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+        app:boxStrokeColor="@color/accent">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/experienceInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:textColor="@color/main_text" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Role dropdown -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/roleBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:hint="Select Role"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+        app:boxStrokeColor="@color/accent">
+
+        <AutoCompleteTextView
+            android:id="@+id/roleSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="none"
+            android:textColor="@color/main_text" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Location dropdown -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/locationBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="28dp"
+        android:hint="Select Location"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+        app:boxStrokeColor="@color/accent">
+
+        <AutoCompleteTextView
+            android:id="@+id/locationSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="none"
+            android:textColor="@color/main_text" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Calculate button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/calcButton"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Estimate Pay"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:backgroundTint="@color/highlight"
+        android:layout_marginBottom="28dp" />
+
+    <!-- Result section -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/resultCard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="16dp"
+        app:cardBackgroundColor="@color/card_bg"
+        app:cardElevation="4dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:id="@+id/payLabel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ESTIMATED PAY"
+                android:textColor="@color/highlight"
+                android:textSize="13sp"
+                android:letterSpacing="0.1"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:id="@+id/payValue"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="$0"
+                android:textColor="@color/main_text"
+                android:textSize="40sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:id="@+id/payNote"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Fill the form above and tap Estimate Pay"
+                android:textColor="@color/sub_text"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+</LinearLayout>
+</ScrollView>

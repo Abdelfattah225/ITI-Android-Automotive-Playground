@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Dark blue-grey palette -->
+    <color name="screen_bg">#1a1a2e</color>
+    <color name="card_bg">#16213e</color>
+    <color name="accent">#0f3460</color>
+    <color name="highlight">#e94560</color>
+    <color name="main_text">#eaeaea</color>
+    <color name="sub_text">#8d99ae</color>
+</resources>
