@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Dark green-teal palette -->
+    <color name="calc_bg">#0d1b2a</color>
+    <color name="calc_display_bg">#1b263b</color>
+    <color name="calc_input_text">#e0e1dd</color>
+    <color name="calc_output_text">#4cc9f0</color>
+    <color name="calc_num_btn">#2a3a55</color>
+    <color name="calc_op_btn">#1a936f</color>
+    <color name="calc_clear_btn">#8d230f</color>
+    <color name="calc_equals_btn">#f77f00</color>
+    <color name="calc_btn_text">#ffffff</color>
+</resources>
